@@ -65,9 +65,6 @@ class ConfigUtil
             case 'integer':
                 $value = intval($value);
                 break;
-            case 'double':
-                $value = doubleval($value);
-                break;
             case 'float':
                 $value = floatval($value);
                 break;

@@ -110,7 +110,7 @@ E;
                 ['type', 'string'],
             ]
         ]);
-        
+
         $cfgEntityDuplicate = $this->getMockInstanceMap(Entity::class, [
             '__get' => [
                 ['module', 'app'],

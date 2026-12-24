@@ -78,7 +78,7 @@ class DatabaseConfigLoaderTest extends PlatineTestCase
         $entity = $this->getMockInstanceMap(Entity::class, [
             '__get' => [
                 ['name', 'tva'],
-                ['type', 'double'],
+                ['type', 'float'],
                 ['value', '19.6'],
             ]
         ]);

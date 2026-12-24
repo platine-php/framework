@@ -110,7 +110,7 @@ class DatabaseConfigLoader implements DatabaseConfigLoaderInterface
     {
         return $this->repository->all();
     }
-    
+
     /**
      * Return the all configurations
      * @param string $group

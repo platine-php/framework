@@ -17,7 +17,6 @@ class ConfigUtilTest extends PlatineTestCase
     {
 
         $this->assertIsInt(ConfigUtil::convertToDataType('1', 'integer'));
-        $this->assertIsFloat(ConfigUtil::convertToDataType('1.000078', 'double'));
         $this->assertIsFloat(ConfigUtil::convertToDataType('4.078', 'float'));
         $this->assertIsArray(ConfigUtil::convertToDataType('a:1:{s:1:"a";i:3;}', 'array'));
         $this->assertTrue(ConfigUtil::convertToDataType('1', 'boolean'));
